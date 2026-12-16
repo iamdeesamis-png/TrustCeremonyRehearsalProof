@@ -1,0 +1,15 @@
+{
+  "schema": "ProductionTrustCeremonyIntake/1",
+  "synthetic": false,
+  "ceremony_performed": false,
+  "source_provenance": "MISSING",
+  "participants": [],
+  "artifacts": {},
+  "custody_continuous": false,
+  "fingerprint_channels_agree": false,
+  "independent_review": false,
+  "revocation_fresh": false,
+  "tsa_fresh": false,
+  "monitor_independence": false,
+  "notice": "EMPTY INTAKE TEMPLATE ONLY. No real ceremony evidence is present or implied."
+}

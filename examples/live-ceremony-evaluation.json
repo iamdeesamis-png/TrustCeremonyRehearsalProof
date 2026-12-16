@@ -1,0 +1,12 @@
+{
+  "deployment_execution_release": false,
+  "l1": "BLOCKED",
+  "l3": "NOT_REACHED",
+  "production_credentials_or_connections": "CLOSED",
+  "production_evidence_acceptance": "BLOCK",
+  "production_trust": "NOT_VERIFIED",
+  "readiness": "L0_BLOCKED",
+  "real_ceremony": "NOT_PERFORMED",
+  "reason": "Software rehearsal cannot establish real participant identity, HSM custody, fingerprint publication or independent in-person witness evidence.",
+  "schema": "TrustCeremonyLiveEvaluation/1"
+}

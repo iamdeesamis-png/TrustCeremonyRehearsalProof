@@ -1,0 +1,110 @@
+{
+  "roles": {
+    "owner": "Approves scope and observes; cannot create or custody the root key.",
+    "root_custodian": "Controls the HSM ceremony and custody log; cannot act as CA/TSA operator or witness.",
+    "ca_operator": "Operates the certificate authority under approved policy; cannot be root custodian or witness.",
+    "tsa_operator": "Operates the timestamp authority; cannot be root custodian, CA operator or witness.",
+    "monitor_operator_a": "Operates monitor A in independent infrastructure/control domain.",
+    "monitor_operator_b": "Operates monitor B in separately administered infrastructure/control domain.",
+    "witness_a": "Independently witnesses identity, fingerprint comparison and custody steps.",
+    "witness_b": "Second independent witness; no shared employer/control domain with witness A.",
+    "auditor": "Independently audits transcript, evidence, roles and chain; cannot produce the evidence audited."
+  },
+  "requirements": [
+    {
+      "identifier": "TR-01",
+      "evidence": "HSM root-key ceremony and custody log",
+      "owner_role": "root_custodian",
+      "verifier_role": "witness_a",
+      "repo32_gate_field": "custody_record",
+      "readiness_mapping": "L1 trust-anchors"
+    },
+    {
+      "identifier": "TR-02",
+      "evidence": "CA chain and certificate policy validation",
+      "owner_role": "ca_operator",
+      "verifier_role": "auditor",
+      "repo32_gate_field": "verifications",
+      "readiness_mapping": "L1 trust-anchors"
+    },
+    {
+      "identifier": "TR-03",
+      "evidence": "Authenticated TSA token, freshness and nonce",
+      "owner_role": "tsa_operator",
+      "verifier_role": "auditor",
+      "repo32_gate_field": "verifications",
+      "readiness_mapping": "L3 authenticated-attestation"
+    },
+    {
+      "identifier": "TR-04",
+      "evidence": "Two independently published root fingerprints",
+      "owner_role": "owner",
+      "verifier_role": "witness_b",
+      "repo32_gate_field": "fingerprint_crosscheck",
+      "readiness_mapping": "L1 trust-anchors"
+    },
+    {
+      "identifier": "TR-05",
+      "evidence": "Two independent monitor identities and domains",
+      "owner_role": "monitor_operator_a",
+      "verifier_role": "auditor",
+      "repo32_gate_field": "verifications",
+      "readiness_mapping": "L3 independent-witnesses"
+    },
+    {
+      "identifier": "TR-06",
+      "evidence": "Distinct real participant identities and approvals",
+      "owner_role": "owner",
+      "verifier_role": "auditor",
+      "repo32_gate_field": "independent_review",
+      "readiness_mapping": "L2 owner authority"
+    },
+    {
+      "identifier": "TR-07",
+      "evidence": "Signed, complete, independently reviewed transcript",
+      "owner_role": "witness_a",
+      "verifier_role": "auditor",
+      "repo32_gate_field": "independent_review",
+      "readiness_mapping": "L3 transparency-checkpoint"
+    },
+    {
+      "identifier": "TR-08",
+      "evidence": "Signer identity/certificate binding",
+      "owner_role": "ca_operator",
+      "verifier_role": "auditor",
+      "repo32_gate_field": "verifications",
+      "readiness_mapping": "L3 signer-binding"
+    }
+  ],
+  "threat_model": [
+    "participant absence or substitution",
+    "role conflation or collusion",
+    "root fingerprint mismatch or substitution",
+    "custody interruption or undocumented access",
+    "stale, unavailable or forged timestamp evidence",
+    "monitor common-mode/control-domain failure",
+    "witness self-attestation or conflicted auditor",
+    "transcript alteration, replay or backdating",
+    "publication channel compromise",
+    "synthetic rehearsal evidence misrepresented as production",
+    "lost, incomplete or contradictory evidence intake"
+  ],
+  "readiness_gaps": {
+    "L1_FOUNDATION": [
+      "trust-anchors",
+      "production-identity"
+    ],
+    "L2_OWNER_AUTHORITY": [
+      "Muse checkpoint",
+      "David approval",
+      "AuthorityProof 3/3"
+    ],
+    "L3_TECHNICAL_ASSURANCE": [
+      "independent-witnesses",
+      "authenticated-attestation",
+      "transparency-checkpoint",
+      "signer-binding",
+      "dependency-policy"
+    ]
+  }
+}

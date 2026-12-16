@@ -1,0 +1,40 @@
+test_abort_never_claims_production (test_tcrp.TCRPTests.test_abort_never_claims_production) ... ok
+test_all_required_production_intake_artifacts_listed (test_tcrp.TCRPTests.test_all_required_production_intake_artifacts_listed) ... ok
+test_audit_hash_chain (test_tcrp.TCRPTests.test_audit_hash_chain) ... ok
+test_audit_tamper_detected (test_tcrp.TCRPTests.test_audit_tamper_detected) ... ok
+test_checklist_has_two_independent_channels (test_tcrp.TCRPTests.test_checklist_has_two_independent_channels) ... ok
+test_checklist_never_requests_secrets (test_tcrp.TCRPTests.test_checklist_never_requests_secrets) ... ok
+test_custody_break_aborts (test_tcrp.TCRPTests.test_custody_break_aborts) ... ok
+test_duplicate_role_blocked (test_tcrp.TCRPTests.test_duplicate_role_blocked) ... ok
+test_duty_conflation_rejected (test_tcrp.TCRPTests.test_duty_conflation_rejected) ... ok
+test_empty_real_intake_template_blocks (test_tcrp.TCRPTests.test_empty_real_intake_template_blocks) ... ok
+test_fingerprint_mismatch_aborts (test_tcrp.TCRPTests.test_fingerprint_mismatch_aborts) ... ok
+test_forged_event_provenance_blocked (test_tcrp.TCRPTests.test_forged_event_provenance_blocked) ... ok
+test_forged_rehearsal_claiming_production_blocked (test_tcrp.TCRPTests.test_forged_rehearsal_claiming_production_blocked) ... ok
+test_four_person_core_conflation_has_specific_error (test_tcrp.TCRPTests.test_four_person_core_conflation_has_specific_error) ... ok
+test_four_person_core_is_explicit_and_distinct (test_tcrp.TCRPTests.test_four_person_core_is_explicit_and_distinct) ... ok
+test_fuzz_intake_inputs_fail_closed (test_tcrp.TCRPTests.test_fuzz_intake_inputs_fail_closed) ... ok
+test_fuzz_participant_inputs_fail_closed (test_tcrp.TCRPTests.test_fuzz_participant_inputs_fail_closed) ... ok
+test_fuzz_rehearsal_report_inputs_fail_closed (test_tcrp.TCRPTests.test_fuzz_rehearsal_report_inputs_fail_closed) ... ok
+test_fuzz_unknown_role_blocked (test_tcrp.TCRPTests.test_fuzz_unknown_role_blocked) ... ok
+test_integration_rehearsal_event_order_and_terminal_state (test_tcrp.TCRPTests.test_integration_rehearsal_event_order_and_terminal_state) ... ok
+test_missing_evidence_fails_closed (test_tcrp.TCRPTests.test_missing_evidence_fails_closed) ... ok
+test_missing_participant_aborts (test_tcrp.TCRPTests.test_missing_participant_aborts) ... ok
+test_missing_role_detected (test_tcrp.TCRPTests.test_missing_role_detected) ... ok
+test_nominal_rehearsal_completes_only_as_rehearsal (test_tcrp.TCRPTests.test_nominal_rehearsal_completes_only_as_rehearsal) ... ok
+test_readiness_checklist_contains_stop_conditions (test_tcrp.TCRPTests.test_readiness_checklist_contains_stop_conditions) ... ok
+test_readiness_l1_l3_mapping_present (test_tcrp.TCRPTests.test_readiness_l1_l3_mapping_present) ... ok
+test_real_or_unlabeled_credential_rejected_by_rehearsal (test_tcrp.TCRPTests.test_real_or_unlabeled_credential_rejected_by_rehearsal) ... ok
+test_repo32_gate_mapping_present (test_tcrp.TCRPTests.test_repo32_gate_mapping_present) ... ok
+test_report_separates_rehearsal_and_human_proof (test_tcrp.TCRPTests.test_report_separates_rehearsal_and_human_proof) ... ok
+test_role_spec_has_all_roles (test_tcrp.TCRPTests.test_role_spec_has_all_roles) ... ok
+test_rollback_is_simulation_only (test_tcrp.TCRPTests.test_rollback_is_simulation_only) ... ok
+test_simulator_uses_noncryptographic_synthetic_credential_labels (test_tcrp.TCRPTests.test_simulator_uses_noncryptographic_synthetic_credential_labels) ... ok
+test_synthetic_evidence_cannot_enter_production (test_tcrp.TCRPTests.test_synthetic_evidence_cannot_enter_production) ... ok
+test_timestamp_failure_aborts (test_tcrp.TCRPTests.test_timestamp_failure_aborts) ... ok
+test_transcript_tampering_blocked (test_tcrp.TCRPTests.test_transcript_tampering_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.011s
+
+OK

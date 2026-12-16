@@ -1,0 +1,658 @@
+{
+  "decision": "PASS_REHEARSAL_DESIGN_ONLY; PRODUCTION_TRUST_BLOCKED",
+  "intake_completeness_template": [
+    {
+      "evidence": "ceremony_transcript",
+      "present": false,
+      "ready": false
+    },
+    {
+      "evidence": "custody_record",
+      "present": false,
+      "ready": false
+    },
+    {
+      "evidence": "fingerprint_publication",
+      "present": false,
+      "ready": false
+    },
+    {
+      "evidence": "certificate_chain",
+      "present": false,
+      "ready": false
+    },
+    {
+      "evidence": "revocation_evidence",
+      "present": false,
+      "ready": false
+    },
+    {
+      "evidence": "tsa_evidence",
+      "present": false,
+      "ready": false
+    },
+    {
+      "evidence": "monitor_identity_registry",
+      "present": false,
+      "ready": false
+    },
+    {
+      "evidence": "independent_audit",
+      "present": false,
+      "ready": false
+    },
+    {
+      "evidence": "participant_separation_record",
+      "present": false,
+      "ready": false
+    }
+  ],
+  "live_evaluation": {
+    "l1": "BLOCKED",
+    "l3": "NOT_REACHED",
+    "production_evidence_acceptance": "BLOCK",
+    "production_trust": "NOT_VERIFIED",
+    "readiness": "L0_BLOCKED",
+    "real_ceremony": "NOT_PERFORMED"
+  },
+  "readiness_gap_mapping": {
+    "L1_FOUNDATION": [
+      "trust-anchors",
+      "production-identity"
+    ],
+    "L2_OWNER_AUTHORITY": [
+      "Muse checkpoint",
+      "David approval",
+      "AuthorityProof 3/3"
+    ],
+    "L3_TECHNICAL_ASSURANCE": [
+      "independent-witnesses",
+      "authenticated-attestation",
+      "transparency-checkpoint",
+      "signer-binding",
+      "dependency-policy"
+    ]
+  },
+  "rehearsal_runs": {
+    "custody_break": {
+      "abort_reason": "CUSTODY_CHAIN_BREAK",
+      "completed_steps": [
+        "scope_approved"
+      ],
+      "decision": "BLOCK_ABORTED",
+      "events": [
+        {
+          "detail": "Synthetic role roster complete.",
+          "hash": "09dbcc3e459977085cc4d18b68c2c12e9af7133ac15e627cecd23784f840515c",
+          "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 1,
+          "step": "participants_verified",
+          "synthetic": true
+        },
+        {
+          "detail": "All required roles assigned to distinct synthetic participant IDs.",
+          "hash": "a5f82bea1019af42286466ab7380498d85617dce3acbc3f3217cba8cc5fb3844",
+          "previous_hash": "09dbcc3e459977085cc4d18b68c2c12e9af7133ac15e627cecd23784f840515c",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 2,
+          "step": "separation_checked",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "b95a56fc6b1f9a9ef9cb7a66104c26518980e0388b3362893336e3cf95809f8a",
+          "previous_hash": "a5f82bea1019af42286466ab7380498d85617dce3acbc3f3217cba8cc5fb3844",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 3,
+          "step": "scope_approved",
+          "synthetic": true
+        },
+        {
+          "detail": "Simulated custody handoff has an unlogged gap.",
+          "hash": "af2ee92b61466a43fa85f5b35b8e38dfc49dace599e685880f2c9ee6800ff553",
+          "previous_hash": "b95a56fc6b1f9a9ef9cb7a66104c26518980e0388b3362893336e3cf95809f8a",
+          "production_performed": false,
+          "result": "BLOCK",
+          "seq": 4,
+          "step": "hsm_custody_rehearsed",
+          "synthetic": true
+        },
+        {
+          "detail": "CUSTODY_CHAIN_BREAK",
+          "hash": "7ae8c38bbd807d51bbe514bc28cf3898a20bee2c525c700633db12ab2590a7e5",
+          "previous_hash": "af2ee92b61466a43fa85f5b35b8e38dfc49dace599e685880f2c9ee6800ff553",
+          "production_performed": false,
+          "result": "BLOCK",
+          "seq": 5,
+          "step": "abort",
+          "synthetic": true
+        },
+        {
+          "detail": "Simulation reset only; no real-world key, credential or custody action was performed.",
+          "hash": "94b4770d7a3776920cafd8562fb08d154bcdbe53125a681867661f28fccf9f5a",
+          "previous_hash": "7ae8c38bbd807d51bbe514bc28cf3898a20bee2c525c700633db12ab2590a7e5",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 6,
+          "step": "rollback_drill",
+          "synthetic": true
+        }
+      ],
+      "production_performed": false,
+      "production_trust_verified": false,
+      "rollback": "SIMULATION_STATE_ONLY",
+      "scenario": "custody_break",
+      "schema": "TrustCeremonyRehearsalReport/1",
+      "state": "ABORTED",
+      "synthetic": true
+    },
+    "fingerprint_mismatch": {
+      "abort_reason": "FINGERPRINT_MISMATCH",
+      "completed_steps": [
+        "scope_approved",
+        "hsm_custody_rehearsed"
+      ],
+      "decision": "BLOCK_ABORTED",
+      "events": [
+        {
+          "detail": "Synthetic role roster complete.",
+          "hash": "09dbcc3e459977085cc4d18b68c2c12e9af7133ac15e627cecd23784f840515c",
+          "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 1,
+          "step": "participants_verified",
+          "synthetic": true
+        },
+        {
+          "detail": "All required roles assigned to distinct synthetic participant IDs.",
+          "hash": "a5f82bea1019af42286466ab7380498d85617dce3acbc3f3217cba8cc5fb3844",
+          "previous_hash": "09dbcc3e459977085cc4d18b68c2c12e9af7133ac15e627cecd23784f840515c",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 2,
+          "step": "separation_checked",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "b95a56fc6b1f9a9ef9cb7a66104c26518980e0388b3362893336e3cf95809f8a",
+          "previous_hash": "a5f82bea1019af42286466ab7380498d85617dce3acbc3f3217cba8cc5fb3844",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 3,
+          "step": "scope_approved",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "4bbb57773d104f909fd855bc8f5294c9d97c7771721fa0e610d353dc0cf6d7d0",
+          "previous_hash": "b95a56fc6b1f9a9ef9cb7a66104c26518980e0388b3362893336e3cf95809f8a",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 4,
+          "step": "hsm_custody_rehearsed",
+          "synthetic": true
+        },
+        {
+          "detail": "Two synthetic channel fingerprints differ.",
+          "hash": "ef116e9e3e1e9f43c0d5d860814560d827f39f76b304ddc04fddc324b8592e9b",
+          "previous_hash": "4bbb57773d104f909fd855bc8f5294c9d97c7771721fa0e610d353dc0cf6d7d0",
+          "production_performed": false,
+          "result": "BLOCK",
+          "seq": 5,
+          "step": "fingerprint_compared",
+          "synthetic": true
+        },
+        {
+          "detail": "FINGERPRINT_MISMATCH",
+          "hash": "c28213e58709e587803d8e46680d96297f9a67d4969b7b94f97faa1e94d4eaa7",
+          "previous_hash": "ef116e9e3e1e9f43c0d5d860814560d827f39f76b304ddc04fddc324b8592e9b",
+          "production_performed": false,
+          "result": "BLOCK",
+          "seq": 6,
+          "step": "abort",
+          "synthetic": true
+        },
+        {
+          "detail": "Simulation reset only; no real-world key, credential or custody action was performed.",
+          "hash": "9003924318063396db293d15aee0bbd2343ae438abbfdc85ec2154a6cb5593b6",
+          "previous_hash": "c28213e58709e587803d8e46680d96297f9a67d4969b7b94f97faa1e94d4eaa7",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 7,
+          "step": "rollback_drill",
+          "synthetic": true
+        }
+      ],
+      "production_performed": false,
+      "production_trust_verified": false,
+      "rollback": "SIMULATION_STATE_ONLY",
+      "scenario": "fingerprint_mismatch",
+      "schema": "TrustCeremonyRehearsalReport/1",
+      "state": "ABORTED",
+      "synthetic": true
+    },
+    "missing_participant": {
+      "abort_reason": "PARTICIPANT_PREFLIGHT_FAILED",
+      "completed_steps": [],
+      "decision": "BLOCK_ABORTED",
+      "events": [
+        {
+          "detail": [
+            "PARTICIPANT_MISSING:auditor",
+            "FOUR_PERSON_CORE_SEPARATION_INCOMPLETE"
+          ],
+          "hash": "2c379b640a0bb258f9e1862dca671ae0ccf0f2104b4ea90843aedf60f1854fac",
+          "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "production_performed": false,
+          "result": "BLOCK",
+          "seq": 1,
+          "step": "participants_verified",
+          "synthetic": true
+        },
+        {
+          "detail": "PARTICIPANT_PREFLIGHT_FAILED",
+          "hash": "1650ddeab95e6438b3c271f2d31f2c63b94b665cc3b0418ae386d4315daa6e5d",
+          "previous_hash": "2c379b640a0bb258f9e1862dca671ae0ccf0f2104b4ea90843aedf60f1854fac",
+          "production_performed": false,
+          "result": "BLOCK",
+          "seq": 2,
+          "step": "abort",
+          "synthetic": true
+        },
+        {
+          "detail": "Simulation reset only; no real-world key, credential or custody action was performed.",
+          "hash": "26b54f341e063c4c4f5ed18ff300c98c7f281720a0132c30bdd719dc2f5d3148",
+          "previous_hash": "1650ddeab95e6438b3c271f2d31f2c63b94b665cc3b0418ae386d4315daa6e5d",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 3,
+          "step": "rollback_drill",
+          "synthetic": true
+        }
+      ],
+      "production_performed": false,
+      "production_trust_verified": false,
+      "rollback": "SIMULATION_STATE_ONLY",
+      "scenario": "missing_participant",
+      "schema": "TrustCeremonyRehearsalReport/1",
+      "state": "ABORTED",
+      "synthetic": true
+    },
+    "nominal": {
+      "abort_reason": null,
+      "completed_steps": [
+        "scope_approved",
+        "hsm_custody_rehearsed",
+        "fingerprint_compared",
+        "fingerprint_published",
+        "ca_chain_rehearsed",
+        "tsa_token_rehearsed",
+        "monitor_independence_checked",
+        "witnesses_confirmed",
+        "auditor_reviewed"
+      ],
+      "decision": "PASS_REHEARSAL_ONLY",
+      "events": [
+        {
+          "detail": "Synthetic role roster complete.",
+          "hash": "09dbcc3e459977085cc4d18b68c2c12e9af7133ac15e627cecd23784f840515c",
+          "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 1,
+          "step": "participants_verified",
+          "synthetic": true
+        },
+        {
+          "detail": "All required roles assigned to distinct synthetic participant IDs.",
+          "hash": "a5f82bea1019af42286466ab7380498d85617dce3acbc3f3217cba8cc5fb3844",
+          "previous_hash": "09dbcc3e459977085cc4d18b68c2c12e9af7133ac15e627cecd23784f840515c",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 2,
+          "step": "separation_checked",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "b95a56fc6b1f9a9ef9cb7a66104c26518980e0388b3362893336e3cf95809f8a",
+          "previous_hash": "a5f82bea1019af42286466ab7380498d85617dce3acbc3f3217cba8cc5fb3844",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 3,
+          "step": "scope_approved",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "4bbb57773d104f909fd855bc8f5294c9d97c7771721fa0e610d353dc0cf6d7d0",
+          "previous_hash": "b95a56fc6b1f9a9ef9cb7a66104c26518980e0388b3362893336e3cf95809f8a",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 4,
+          "step": "hsm_custody_rehearsed",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "1431ce297c355709a89b523ffe1b544d8c9b054e512baa1aeb69b8a83ff1839d",
+          "previous_hash": "4bbb57773d104f909fd855bc8f5294c9d97c7771721fa0e610d353dc0cf6d7d0",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 5,
+          "step": "fingerprint_compared",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "b96c90c97d792d637185f3ff68a0cf987be74c78c0854b0234af958d6152189a",
+          "previous_hash": "1431ce297c355709a89b523ffe1b544d8c9b054e512baa1aeb69b8a83ff1839d",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 6,
+          "step": "fingerprint_published",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "a86d99a942112d2294d0ee11fdebb6fb082fe512f7bd2d3ffdb816447c45779a",
+          "previous_hash": "b96c90c97d792d637185f3ff68a0cf987be74c78c0854b0234af958d6152189a",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 7,
+          "step": "ca_chain_rehearsed",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "8a281ca9b9238a6d9a846cd631ee349a26fef02a7ec01d168c686decc80bff53",
+          "previous_hash": "a86d99a942112d2294d0ee11fdebb6fb082fe512f7bd2d3ffdb816447c45779a",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 8,
+          "step": "tsa_token_rehearsed",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "df37661c766d76ea385f21a64a54216f9786f8ba5402ec27cc0a36954c14b0bb",
+          "previous_hash": "8a281ca9b9238a6d9a846cd631ee349a26fef02a7ec01d168c686decc80bff53",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 9,
+          "step": "monitor_independence_checked",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "aa71247ca5a79bcd4de5eafe55a654f44dfee507790b36faf530c2d0b6047360",
+          "previous_hash": "df37661c766d76ea385f21a64a54216f9786f8ba5402ec27cc0a36954c14b0bb",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 10,
+          "step": "witnesses_confirmed",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "f49c1a54d51bc2848eb85795f8f7d97b3767e73c552c54eccd52c0326b00fb98",
+          "previous_hash": "aa71247ca5a79bcd4de5eafe55a654f44dfee507790b36faf530c2d0b6047360",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 11,
+          "step": "auditor_reviewed",
+          "synthetic": true
+        },
+        {
+          "detail": "Dry-run completed; production ceremony remains unperformed.",
+          "hash": "aa4f9b3b121e385e0833a8ecf91d11d74f2e3880052dc12b6b623758469cb80f",
+          "previous_hash": "f49c1a54d51bc2848eb85795f8f7d97b3767e73c552c54eccd52c0326b00fb98",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 12,
+          "step": "rehearsal_closed",
+          "synthetic": true
+        }
+      ],
+      "production_performed": false,
+      "production_trust_verified": false,
+      "rollback": "SIMULATION_STATE_ONLY",
+      "scenario": "nominal",
+      "schema": "TrustCeremonyRehearsalReport/1",
+      "state": "REHEARSAL_COMPLETE",
+      "synthetic": true
+    },
+    "timestamp_failure": {
+      "abort_reason": "TSA_UNAVAILABLE_OR_STALE",
+      "completed_steps": [
+        "scope_approved",
+        "hsm_custody_rehearsed",
+        "fingerprint_compared",
+        "fingerprint_published",
+        "ca_chain_rehearsed"
+      ],
+      "decision": "BLOCK_ABORTED",
+      "events": [
+        {
+          "detail": "Synthetic role roster complete.",
+          "hash": "09dbcc3e459977085cc4d18b68c2c12e9af7133ac15e627cecd23784f840515c",
+          "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 1,
+          "step": "participants_verified",
+          "synthetic": true
+        },
+        {
+          "detail": "All required roles assigned to distinct synthetic participant IDs.",
+          "hash": "a5f82bea1019af42286466ab7380498d85617dce3acbc3f3217cba8cc5fb3844",
+          "previous_hash": "09dbcc3e459977085cc4d18b68c2c12e9af7133ac15e627cecd23784f840515c",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 2,
+          "step": "separation_checked",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "b95a56fc6b1f9a9ef9cb7a66104c26518980e0388b3362893336e3cf95809f8a",
+          "previous_hash": "a5f82bea1019af42286466ab7380498d85617dce3acbc3f3217cba8cc5fb3844",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 3,
+          "step": "scope_approved",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "4bbb57773d104f909fd855bc8f5294c9d97c7771721fa0e610d353dc0cf6d7d0",
+          "previous_hash": "b95a56fc6b1f9a9ef9cb7a66104c26518980e0388b3362893336e3cf95809f8a",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 4,
+          "step": "hsm_custody_rehearsed",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "1431ce297c355709a89b523ffe1b544d8c9b054e512baa1aeb69b8a83ff1839d",
+          "previous_hash": "4bbb57773d104f909fd855bc8f5294c9d97c7771721fa0e610d353dc0cf6d7d0",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 5,
+          "step": "fingerprint_compared",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "b96c90c97d792d637185f3ff68a0cf987be74c78c0854b0234af958d6152189a",
+          "previous_hash": "1431ce297c355709a89b523ffe1b544d8c9b054e512baa1aeb69b8a83ff1839d",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 6,
+          "step": "fingerprint_published",
+          "synthetic": true
+        },
+        {
+          "detail": "Scripted synthetic rehearsal checkpoint; not production evidence.",
+          "hash": "a86d99a942112d2294d0ee11fdebb6fb082fe512f7bd2d3ffdb816447c45779a",
+          "previous_hash": "b96c90c97d792d637185f3ff68a0cf987be74c78c0854b0234af958d6152189a",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 7,
+          "step": "ca_chain_rehearsed",
+          "synthetic": true
+        },
+        {
+          "detail": "Synthetic TSA unavailable or stale; no timestamp accepted.",
+          "hash": "20a1c85c3c6ef6b83da23a23ab9fdfb7733287172a3b525804a7a4056bd9def9",
+          "previous_hash": "a86d99a942112d2294d0ee11fdebb6fb082fe512f7bd2d3ffdb816447c45779a",
+          "production_performed": false,
+          "result": "BLOCK",
+          "seq": 8,
+          "step": "tsa_token_rehearsed",
+          "synthetic": true
+        },
+        {
+          "detail": "TSA_UNAVAILABLE_OR_STALE",
+          "hash": "c3ba796fd56fd5e9a9151078882f8414d5df02500486f815a044a6f4ae9b27d0",
+          "previous_hash": "20a1c85c3c6ef6b83da23a23ab9fdfb7733287172a3b525804a7a4056bd9def9",
+          "production_performed": false,
+          "result": "BLOCK",
+          "seq": 9,
+          "step": "abort",
+          "synthetic": true
+        },
+        {
+          "detail": "Simulation reset only; no real-world key, credential or custody action was performed.",
+          "hash": "87d49cfc94ed5d341a01c2ab048ccf213c125ac687e1efde228c6ac3f2221980",
+          "previous_hash": "c3ba796fd56fd5e9a9151078882f8414d5df02500486f815a044a6f4ae9b27d0",
+          "production_performed": false,
+          "result": "PASS",
+          "seq": 10,
+          "step": "rollback_drill",
+          "synthetic": true
+        }
+      ],
+      "production_performed": false,
+      "production_trust_verified": false,
+      "rollback": "SIMULATION_STATE_ONLY",
+      "scenario": "timestamp_failure",
+      "schema": "TrustCeremonyRehearsalReport/1",
+      "state": "ABORTED",
+      "synthetic": true
+    }
+  },
+  "repo32_gate_mapping": {
+    "custody_record": "signed custody chain and HSM custody record",
+    "fingerprint_crosscheck": "two separately administered publication channels agree",
+    "independent_review": "auditor's independent review receipt",
+    "source_provenance": "INDEPENDENTLY_VERIFIABLE",
+    "synthetic": "must be false for production intake",
+    "verifications": "Repo32 verifies signatures, X.509 path, revocation and TSA evidence"
+  },
+  "requirements": [
+    {
+      "evidence": "HSM root-key ceremony and custody log",
+      "identifier": "TR-01",
+      "owner_role": "root_custodian",
+      "readiness_mapping": "L1 trust-anchors",
+      "repo32_gate_field": "custody_record",
+      "verifier_role": "witness_a"
+    },
+    {
+      "evidence": "CA chain and certificate policy validation",
+      "identifier": "TR-02",
+      "owner_role": "ca_operator",
+      "readiness_mapping": "L1 trust-anchors",
+      "repo32_gate_field": "verifications",
+      "verifier_role": "auditor"
+    },
+    {
+      "evidence": "Authenticated TSA token, freshness and nonce",
+      "identifier": "TR-03",
+      "owner_role": "tsa_operator",
+      "readiness_mapping": "L3 authenticated-attestation",
+      "repo32_gate_field": "verifications",
+      "verifier_role": "auditor"
+    },
+    {
+      "evidence": "Two independently published root fingerprints",
+      "identifier": "TR-04",
+      "owner_role": "owner",
+      "readiness_mapping": "L1 trust-anchors",
+      "repo32_gate_field": "fingerprint_crosscheck",
+      "verifier_role": "witness_b"
+    },
+    {
+      "evidence": "Two independent monitor identities and domains",
+      "identifier": "TR-05",
+      "owner_role": "monitor_operator_a",
+      "readiness_mapping": "L3 independent-witnesses",
+      "repo32_gate_field": "verifications",
+      "verifier_role": "auditor"
+    },
+    {
+      "evidence": "Distinct real participant identities and approvals",
+      "identifier": "TR-06",
+      "owner_role": "owner",
+      "readiness_mapping": "L2 owner authority",
+      "repo32_gate_field": "independent_review",
+      "verifier_role": "auditor"
+    },
+    {
+      "evidence": "Signed, complete, independently reviewed transcript",
+      "identifier": "TR-07",
+      "owner_role": "witness_a",
+      "readiness_mapping": "L3 transparency-checkpoint",
+      "repo32_gate_field": "independent_review",
+      "verifier_role": "auditor"
+    },
+    {
+      "evidence": "Signer identity/certificate binding",
+      "identifier": "TR-08",
+      "owner_role": "ca_operator",
+      "readiness_mapping": "L3 signer-binding",
+      "repo32_gate_field": "verifications",
+      "verifier_role": "auditor"
+    }
+  ],
+  "schema": "TrustCeremonyRehearsalGapReport/1",
+  "threat_model": [
+    "participant absence or substitution",
+    "role conflation or collusion",
+    "root fingerprint mismatch or substitution",
+    "custody interruption or undocumented access",
+    "stale, unavailable or forged timestamp evidence",
+    "monitor common-mode/control-domain failure",
+    "witness self-attestation or conflicted auditor",
+    "transcript alteration, replay or backdating",
+    "publication channel compromise",
+    "synthetic rehearsal evidence misrepresented as production",
+    "lost, incomplete or contradictory evidence intake"
+  ],
+  "what_only_real_ceremony_can_prove": [
+    "Actual legal identity, authority, consent and physical presence of each participant.",
+    "HSM authenticity, firmware, security boundary, dual control and real root-key generation/custody.",
+    "Real root fingerprint independently retrieved and published by two distinct channel operators.",
+    "Real CA policy, certificate chain, key custody and revocation responder identity/status.",
+    "Real TSA identity, signature, time source, freshness, nonce and policy.",
+    "Real monitor operators, infrastructure and control-domain independence.",
+    "Actual witness independence, auditor independence and signed in-person transcript.",
+    "Real evidence signatures and Repo32 production crypto validation; ReadinessProof owner acceptance."
+  ],
+  "what_rehearsal_proves": [
+    "The scripted order and required role roster can be exercised offline.",
+    "The simulator detects missing participants and duty conflation.",
+    "Fingerprint disagreement, custody interruption and TSA failure stop the simulated flow.",
+    "Abort and rollback drill leave the simulator in an explicit ABORTED state.",
+    "Transcript event ordering and local hash-chain tampering can be tested.",
+    "Evidence intake can fail closed when real-world records or independent verification receipts are absent."
+  ]
+}

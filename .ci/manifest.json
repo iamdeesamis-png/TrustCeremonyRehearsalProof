@@ -1,0 +1,27 @@
+{
+  "name": "TrustCeremonyRehearsalProof offline CI",
+  "version": 1,
+  "runtime": "Python standard library",
+  "network": false,
+  "package_install": false,
+  "deployment": false,
+  "execution_of_production_ceremony": false,
+  "commands": [
+    "python3 -m compileall -q tcrp tests",
+    "python3 -m unittest discover -s tests -v",
+    "python3 -m tcrp rehearse",
+    "python3 -m tcrp report",
+    "python3 -m tcrp live-evaluate",
+    "python3 -m tcrp validate-intake",
+    "python3 -m tcrp verify-audit",
+    "python3 -m tcrp build-bundle",
+    "python3 -m tcrp verify-bundle"
+  ],
+  "required_live_decision": {
+    "real_ceremony": "NOT_PERFORMED",
+    "production_trust": "NOT_VERIFIED",
+    "readiness": "L0_BLOCKED",
+    "l1": "BLOCKED",
+    "l3": "NOT_REACHED"
+  }
+}

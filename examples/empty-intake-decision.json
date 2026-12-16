@@ -1,0 +1,34 @@
+{
+  "accepted": false,
+  "decision": "BLOCK",
+  "errors": [
+    "REAL_CEREMONY_NOT_CONFIRMED",
+    "SOURCE_PROVENANCE_NOT_VERIFIABLE",
+    "EVIDENCE_MISSING:ceremony_transcript",
+    "EVIDENCE_MISSING:custody_record",
+    "EVIDENCE_MISSING:fingerprint_publication",
+    "EVIDENCE_MISSING:certificate_chain",
+    "EVIDENCE_MISSING:revocation_evidence",
+    "EVIDENCE_MISSING:tsa_evidence",
+    "EVIDENCE_MISSING:monitor_identity_registry",
+    "EVIDENCE_MISSING:independent_audit",
+    "EVIDENCE_MISSING:participant_separation_record",
+    "PARTICIPANT_ROSTER_INCOMPLETE",
+    "CUSTODY_CONTINUITY_NOT_VERIFIED",
+    "FINGERPRINT_PUBLICATION_MISMATCH",
+    "INDEPENDENT_REVIEW_MISSING",
+    "REVOCATION_FRESHNESS_NOT_VERIFIED",
+    "TSA_FRESHNESS_NOT_VERIFIED",
+    "MONITOR_INDEPENDENCE_NOT_VERIFIED",
+    "REPO32_CRYPTOGRAPHIC_VERIFICATION_MISSING_OR_FAILED"
+  ],
+  "note": "Acceptance is a structural precheck only; Repo32 independent cryptographic verification and ReadinessProof owners must separately accept evidence.",
+  "production_trust_verified": false,
+  "repo32_gate_input": {
+    "custody_record": false,
+    "fingerprint_crosscheck": false,
+    "independent_review": false,
+    "source_provenance": "MISSING",
+    "synthetic": false
+  }
+}
